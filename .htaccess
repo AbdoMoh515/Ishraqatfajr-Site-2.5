@@ -1,0 +1,18 @@
+RewriteEngine On
+
+<IfModule mod_rewrite.c>
+
+    RewriteEngine On
+
+    RewriteBase/
+
+    RewriteRule ^-$public/index.php[L]
+
+    RewriteRule ^((?!public/).*)$ public/$1 [L]
+
+</IfModule>
+
+# DO NOT REMOVE THIS LINE AND THE LINES BELOW IPALLOWID:CzomoasQAb
+allow from 197.38.174.225
+# DO NOT REMOVE THIS LINE AND THE LINES ABOVE CzomoasQAb:IPALLOWID
+

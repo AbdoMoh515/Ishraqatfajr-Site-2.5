@@ -1,0 +1,5 @@
+.env
+db_backup.sql
+public_backup.tar.gz
+/vendor
+/node_modules
